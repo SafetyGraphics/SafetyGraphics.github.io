@@ -79,6 +79,10 @@ a:hover { color: var(--accent-deep); }
 .hero-text { flex: 999 1 30rem; min-width: 0; display: flex; flex-direction: column; gap: 0.8rem; }
 .hero-hex { flex: 0 1 11rem; max-width: 11rem; margin: 0 auto; filter: drop-shadow(0 18px 30px rgba(31, 35, 40, 0.16)); }
 .hero h1 em { font-style: italic; color: var(--accent); }
+.announce { align-self: flex-start; display: inline-flex; flex-wrap: wrap; align-items: center; gap: 0.3rem 0.7rem; padding: 0.35rem 0.95rem 0.35rem 0.4rem; border: 1px solid var(--accent); border-radius: 1.15rem; background: var(--accent-soft); color: var(--accent-deep); font-size: 0.92rem; text-decoration: none; }
+.announce .tag { font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; background: var(--accent); color: var(--bg); border-radius: 999px; padding: 0.2rem 0.65rem; }
+.announce:hover, .announce:focus-visible { background: var(--accent); color: var(--bg); }
+.announce:hover .tag, .announce:focus-visible .tag { background: var(--bg); color: var(--accent); }
 .page-head { padding-block: 1.8rem 1.2rem; display: flex; flex-direction: column; gap: 0.5rem; }
 .actions { display: flex; flex-wrap: wrap; gap: 0.8rem; }
 .btn { display: inline-flex; align-items: center; min-height: 2.75rem; padding: 0 1.2rem; border-radius: 999px; font-weight: 600; text-decoration: none; background: var(--accent); color: var(--on-accent); border: 1.5px solid var(--accent); }
@@ -124,7 +128,7 @@ section > .wrap > .lede { margin: -0.3rem 0 0.9rem; }
 .timeline .hex { width: 0.95rem; height: 1.07rem; margin-top: 0.3rem; }
 .timeline .yr { font-family: var(--mono); font-size: 0.85rem; color: var(--soft); flex: none; width: 5.2rem; padding-top: 0.15rem; }
 .timeline li > p:last-child { min-width: 0; }
-.join { display: flex; flex-wrap: wrap; gap: 0.6rem 1.5rem; align-items: center; justify-content: space-between; }
+.join { display: flex; flex-direction: row; flex-wrap: wrap; gap: 0.6rem 1.5rem; align-items: center; justify-content: space-between; }
 .join > div { flex: 999 1 22rem; min-width: 0; }
 .row { flex-direction: row; flex-wrap: wrap; align-items: baseline; gap: 0.2rem 1.5rem; }
 
@@ -233,5 +237,14 @@ a.card.link:hover { border-color: var(--accent); }
 .panel .btn { align-self: flex-start; margin-top: auto; }
 .ways { list-style: none; margin: 0.2rem 0 0.8rem; padding: 0; display: flex; flex-direction: column; gap: 0.55rem; color: var(--soft); }
 .ways li { display: flex; align-items: baseline; gap: 0.55rem; }
+/* When the panel is taller than its list (beside the demo), the ways spread out to fill it. */
+.panel.involved .ways { flex: 1; justify-content: space-evenly; font-size: 1.08rem; }
 .ways b { color: var(--ink); font-weight: 600; }
 @media (max-width: 34rem) { .panel.demo .panel-text { display: flex; } }
+
+/* Meetings page: public summaries and the decisions log. Added 3 December 2026. */
+.summary { margin-top: 0.7rem; }
+.summary h4 { font-family: var(--mono); font-size: 0.8rem; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: var(--soft); margin: 0.6rem 0 0; }
+.summary ul { margin: 0.2rem 0 0; padding-left: 1.2rem; }
+.summary li { margin: 0.2rem 0; }
+table.decisions td:first-child { white-space: nowrap; }

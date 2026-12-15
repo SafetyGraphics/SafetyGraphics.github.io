@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Relaunching Interactive Safety Graphics</title>
-<meta name="description" content="The Interactive Safety Graphics working group is relaunching in early 2027: rebuilt graphics, AI workflows led by human experts, and quality documentation built in.">
+<meta name="description" content="After a few quiet years, the Interactive Safety Graphics working group is back in early 2027, with a new website, rebuilt tools, and a big question: how should AI help with safety monitoring in clinical trials?">
 <meta name="robots" content="noindex">
 <link rel="icon" href="assets/safetyGraphicsHex.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -21,6 +21,7 @@
 <nav class="site-nav" aria-label="Main">
 <a href="index.html">Home</a>
 <a href="about.html">About</a>
+<a href="meetings.html">Meetings</a>
 <a href="news.html" aria-current="page">News</a>
 <button class="theme-btn" type="button" aria-label="Switch between light and dark">
 <svg class="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
@@ -32,52 +33,34 @@
 </header>
 <main>
 <div class="wrap page-head">
-<p class="eyebrow">News · <span class="todo">date to come</span></p>
+<p class="eyebrow">News · 15 December 2026 · Jeremy Wildfire</p>
 <h1>Relaunching Interactive Safety Graphics</h1>
-<p class="draft-flag">Draft for discussion, 9 November 2026. The text is the working draft of the blog post; it is not final and has not been sent.</p>
 </div>
 
 <section style="padding-top: 0">
 <div class="wrap prose">
+<p>We’re excited to announce that the Interactive Safety Graphics (ISG) working group is relaunching in early 2027, after a few quiet years. There’s a brand new <a href="https://safetygraphics.github.io/">working group website</a>, and one big new focus: figuring out how AI can help with safety monitoring in clinical trials. <strong>Want to be part of it? <a href="https://docs.google.com/forms/d/e/1FAIpQLScofrxZbzrkt1PrBVoPwTe0maraxJFFh21Yh8S4vZhuYFWfGw/viewform">Fill in the interest form</a>.</strong></p>
+<video src="assets/safety-viz-demo.mp4" poster="assets/safety-viz-demo.jpg" controls muted playsinline preload="metadata" style="width: 100%"></video>
+<p><em>The safety.viz demo in 50 seconds. <a href="https://jwildfire.github.io/study.viz/">Try it yourself</a>.</em></p>
 <h2>Background</h2>
-<p>The Interactive Safety Graphics (ISG) working group started around 2018, as a workstream of the ASA Biopharmaceutical Section's Safety Scientific Working Group with DIA. Together, members from industry, academia and the FDA built <a href="https://github.com/SafetyGraphics/safetyGraphics">safetyGraphics</a>: free, open-source interactive charts for reviewing safety data in clinical trials.</p>
-<p>The project has been on hiatus since early 2021, but we’re excited to announce we're relaunching the group in early 2027. Here's what's changing, and what isn't.</p>
-
-<h2>What's not changing</h2>
+<p>The ISG working group started around 2018, as a workstream of the ASA Biopharmaceutical Section’s Safety Scientific Working Group with DIA. Together, members from industry, academia and the FDA built <a href="https://github.com/SafetyGraphics/safetyGraphics">safetyGraphics</a>: free, open-source interactive charts for reviewing safety data in clinical trials. The project has been on hiatus since early 2021. Here’s what’s changing, and what isn’t.</p>
+<h2>What’s not changing</h2>
 <p>The heart of the group is still the collaboration between clinical and technical groups who are passionate about modernizing clinical trials.</p>
 <ul>
 <li>Clinicians and safety scientists say what a chart needs to show, and sign off on whether it shows it correctly. Jim Buchanan leads the clinical side.</li>
 <li>Statisticians and developers build it. Jeremy Wildfire leads the technical side.</li>
 <li>Membership stays open, the code stays open source (Apache 2.0), and members speak for themselves, not for their employers.</li>
 </ul>
-
-<h2>What's changing</h2>
-<h3>1. Better Graphics</h3>
-<p>The core charts in safetyGraphics were built over 10 years ago and a lot has changed since then. That change has only accelerated in the last few years as AI coding agents have rapidly improved and made more ambitious projects possible without extensive resourcing and funding.</p>
-<p>Jeremy and Jim started rebuilding safetyGraphics from the ground up using AI in 2026. You can read about that work in the <a href="https://jwildfire.github.io/2026/10/21/rpharma-2026-keynote-annotated.html">recap of Jeremy’s 2026 R/Pharma Keynote</a>. The new packages <a href="https://jwildfire.github.io/safety.viz/">safety.viz</a> (JavaScript) and <a href="https://jwildfire.github.io/gsm.safety/">gsm.safety</a> (R) will serve as the foundation for the relaunched group. In 2027 the priority is firming up that new foundation and creating an AI-supported development model that will support expanding the framework to new domains.</p>
-
-<h3>2. AI Workflows + Human Experts</h3>
-<p>The way software is created is evolving rapidly (see <a href="https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/">METR's measurements of how long a task AI agents can finish</a>, and the <a href="https://survey.stackoverflow.co/2025/ai">2025 Stack Overflow developer survey</a>). AI agents did all of the programming and much of the coordination for the updated versions of the graphics. Agents wrote and tested the code, turned feedback into tracked issues, organized demo data, drafted release notes and helped make the slides for the presentation.</p>
-<p>While AI did a lot of work on the new version of the tools, Jeremy and Jim made the key decisions. Jim reviewed the graphics and pointed to papers and workflows documenting emerging clinical best practice. Jeremy set up the technical framework to embed critical evidence into the development process and support deployment in GxP frameworks.</p>
-<p>The new working group will be run using agentic AI workflows driven by human expertise. It's all in the open. Every change an agent makes is a public pull request that says an agent drafted it and names the person who reviewed it. The next step is to scale this effort up from 2 people, to an entire working group. We need a simple intake process for clinician comments, contributor guidelines for multiple users (and their own AI agents), and many other process improvements to support these new ways of working.</p>
-
-<h3>3. Quality documentation built in</h3>
-<p>The first question we had when presenting the original version of the safetyGraphics tools was “Are they validated?”, and while we did our best to make sure the tools worked as expected, the honest answer to that question was “No, they’re exploratory.” The new version of the tools seek to improve on that.</p>
-<p>We plan to embed formal quality gates in all parts of the new workflows. Both human and AI driven quality is part of the work, not an afterthought.</p>
+<h2>What’s changing</h2>
 <ul>
-<li>Every chart has written requirements, tests linked to those requirements, and an evidence page on the site showing which pass. There are nearly 3,000 tests in safety.viz alone right now (<a href="https://github.com/jwildfire/safety.viz/releases/tag/v1.11.3">2,541 unit and 456 browser tests in v1.11.3</a>).</li>
-<li>Every chart carries a status (Qualified, Exploratory, Experimental or Prototype), so users know how far to trust it. None is Qualified yet; getting there is part of the 2027 work.</li>
-<li>Clinical changes are signed off separately from code review, and every release has short release notes.</li>
+<li><strong>A new focus on AI in safety monitoring.</strong> Over the past year I rebuilt the core charts from the ground up using AI: <a href="https://jwildfire.github.io/safety.viz/">safety.viz</a>, the <a href="https://jwildfire.github.io/study.viz/">study.viz</a> app and <a href="https://jwildfire.github.io/gsm.safety/">gsm.safety</a>. The full story is in the <a href="https://jwildfire.github.io/2026/10/21/rpharma-2026-keynote-annotated.html">recap of my 2026 R/Pharma keynote</a>. Jim and I talked several times ahead of the keynote, and we’ve been meeting regularly since to plan the relaunch.</li>
+<li><strong>AI writes the code, people make the decisions.</strong> <a href="https://jwildfire.github.io/keynote/keynote.html#50">Best practices are changing fast</a>, and having one maintainer review every pull request doesn’t scale when AI makes changes easy to send. Agents will write most of the code, and people will focus on review and decisions, all in the open.</li>
+<li><strong>AI helps run the group.</strong> Agents will write up meeting minutes and triage questions and comments from users, bringing them to the group’s leadership to decide what to build.</li>
 </ul>
-
-<h2>How can I contribute?</h2>
-<ul>
-<li>Try the tools: the <a href="https://jwildfire.github.io/safety.viz/demo/index.html">demo app</a> and gallery are on the <a href="https://jwildfire.github.io/safety.viz/">safety.viz site</a>. Tell us what's wrong, confusing or missing at <span class="todo">contact link</span></li>
-<li>Send feedback by email. You don't need GitHub: every request is logged and checked, and you'll hear back on what happened to it. <a href="request.html">How it works</a></li>
-<li>Clinicians and safety scientists: review clinical changes before they're released.</li>
-<li>Statisticians and developers: pick up a starter issue with the contributor guide (piloted this winter), or learn to run the agents for your own work.</li>
-</ul>
-<p>Ready to re-join? Fill in the short interest form (<span class="todo">link to come</span>) and tell us how you'd like to contribute. We'll follow up with the details of the first monthly meeting in January.</p>
+<p>We’ll talk through the details, including how intake works, at the relaunch meeting in January.</p>
+<h2>How can I get involved?</h2>
+<p>Try the <a href="https://jwildfire.github.io/study.viz/">study.viz app</a> or the <a href="https://jwildfire.github.io/safety.viz/">safety.viz chart gallery</a>, then fill in the short <a href="https://docs.google.com/forms/d/e/1FAIpQLScofrxZbzrkt1PrBVoPwTe0maraxJFFh21Yh8S4vZhuYFWfGw/viewform">interest form</a> and tell us how you’d like to contribute, whether that’s clinical review, development, or just feedback. We’ll follow up with details of the first meeting, in late January.</p>
+<p><em>AI collaboration note: Jeremy outlined and dictated this announcement. Claude wrote the drafts, and Jeremy edited and reviewed the final text.</em></p>
 </div>
 </section>
 </main>
@@ -86,10 +69,8 @@
 <div class="wrap">
 <span>Interactive Safety Graphics working group. Open source, Apache 2.0.</span>
 <nav aria-label="Footer">
-<a href="about.html#requests">Send a request</a>
-<a href="about.html#decisions">Decisions log</a>
 <a href="https://github.com/jwildfire/safety.viz">Code on GitHub</a>
-<a href="https://safetygraphics.github.io/about">Earlier site</a>
+<a href="https://safetygraphics.github.io/archive/">Earlier site</a>
 </nav>
 </div>
 </footer>

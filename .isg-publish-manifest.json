@@ -1,0 +1,32 @@
+{
+ "about": "Every file the ISG working group's publish step has written to this repository. The publish step deletes only files named here, and never writes over a file that is not named here.",
+ "files": [
+  "about.html",
+  "announcement.html",
+  "assets/safety-viz-demo.jpg",
+  "assets/safety-viz-demo.mp4",
+  "assets/safetyGraphicsHex.png",
+  "assets/site.css",
+  "assets/site.js",
+  "dev/about.html",
+  "dev/announcement.html",
+  "dev/assets/safety-viz-demo.jpg",
+  "dev/assets/safety-viz-demo.mp4",
+  "dev/assets/safetyGraphicsHex.png",
+  "dev/assets/site.css",
+  "dev/assets/site.js",
+  "dev/index.html",
+  "dev/keynote.html",
+  "dev/meetings.html",
+  "dev/members.html",
+  "dev/news.html",
+  "dev/request.html",
+  "index.html",
+  "keynote.html",
+  "meetings.html",
+  "members.html",
+  "news.html",
+  "request.html",
+  "roadmap.html"
+ ]
+}

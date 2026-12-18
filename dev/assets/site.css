@@ -68,8 +68,8 @@ a:hover { color: var(--accent-deep); }
 .brand { display: flex; align-items: center; gap: 0.7rem; text-decoration: none; color: var(--ink); font-family: var(--serif); font-size: 1.35rem; }
 .brand .sg-hex { width: 2rem; }
 .site-nav { display: flex; flex-wrap: wrap; align-items: center; gap: 0.2rem 1.4rem; font-size: 0.98rem; }
-.site-nav a { color: var(--soft); text-decoration: none; padding: 0.55rem 0; border-bottom: 2px solid transparent; }
-.site-nav a:hover { color: var(--ink); }
+.site-nav a:not(.btn) { color: var(--soft); text-decoration: none; padding: 0.55rem 0; border-bottom: 2px solid transparent; }
+.site-nav a:not(.btn):hover { color: var(--ink); }
 .site-nav a[aria-current="page"] { color: var(--ink); border-bottom-color: var(--accent); }
 .theme-btn { width: 2.75rem; height: 2.75rem; display: grid; place-items: center; background: none; border: 1px solid var(--rule); border-radius: 999px; color: var(--soft); cursor: pointer; }
 .theme-btn .moon { display: var(--moon); } .theme-btn .sun { display: var(--sun); }

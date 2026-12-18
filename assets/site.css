@@ -83,6 +83,9 @@ a:hover { color: var(--accent-deep); }
 .announce .tag { font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; background: var(--accent); color: var(--bg); border-radius: 999px; padding: 0.2rem 0.65rem; }
 .announce:hover, .announce:focus-visible { background: var(--accent); color: var(--bg); }
 .announce:hover .tag, .announce:focus-visible .tag { background: var(--bg); color: var(--accent); }
+.announce.blue { --accent: #2473b8; --accent-deep: #17558c; --accent-soft: rgba(81, 159, 221, 0.12); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .announce.blue { --accent: #7cbcf0; --accent-deep: #b7d9f6; --accent-soft: rgba(81, 159, 221, 0.16); } }
+:root[data-theme="dark"] .announce.blue { --accent: #7cbcf0; --accent-deep: #b7d9f6; --accent-soft: rgba(81, 159, 221, 0.16); }
 .page-head { padding-block: 1.8rem 1.2rem; display: flex; flex-direction: column; gap: 0.5rem; }
 .actions { display: flex; flex-wrap: wrap; gap: 0.8rem; }
 .btn { display: inline-flex; align-items: center; min-height: 2.75rem; padding: 0 1.2rem; border-radius: 999px; font-weight: 600; text-decoration: none; background: var(--accent); color: var(--on-accent); border: 1.5px solid var(--accent); }

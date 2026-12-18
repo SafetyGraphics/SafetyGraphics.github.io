@@ -87,6 +87,7 @@ a:hover { color: var(--accent-deep); }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .announce.blue { --accent: #7cbcf0; --accent-deep: #b7d9f6; --accent-soft: rgba(81, 159, 221, 0.16); } }
 :root[data-theme="dark"] .announce.blue { --accent: #7cbcf0; --accent-deep: #b7d9f6; --accent-soft: rgba(81, 159, 221, 0.16); }
 .page-head { padding-block: 1.8rem 1.2rem; display: flex; flex-direction: column; gap: 0.5rem; }
+.page-head.narrow { max-width: 44rem; } /* over a .prose column: the header shares its width and left edge */
 .actions { display: flex; flex-wrap: wrap; gap: 0.8rem; }
 .btn { display: inline-flex; align-items: center; min-height: 2.75rem; padding: 0 1.2rem; border-radius: 999px; font-weight: 600; text-decoration: none; background: var(--accent); color: var(--on-accent); border: 1.5px solid var(--accent); }
 .btn:hover { background: var(--accent-deep); border-color: var(--accent-deep); color: var(--on-accent); }
